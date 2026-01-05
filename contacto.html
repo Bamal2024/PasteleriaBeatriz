@@ -1,0 +1,72 @@
+<!-- contacto.html -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Pastelería Dulce Beatriz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+        <h1>Contacto</h1>
+    </header>
+
+    <section>
+        <form id="form-contacto" action="misitio/ingreso.php" method="post">
+            <fieldset>
+                <legend>Datos personales</legend>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" size="15" maxlength="30" required>
+
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" size="15" maxlength="30" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="text" id="telefono" name="telefono" size="15" maxlength="15" required>
+
+                <label for="ciudad">Ciudad:</label>
+                <input type="text" id="ciudad" name="ciudad" size="15" maxlength="15" required>
+            </fieldset>
+
+            <!-- Comentarios -->
+            <label for="txtComentario">Comentarios </label>
+            <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 10px;">
+                <input type="text" id="txtComentario" cols="30" rows="6" required
+                    placeholder="Escribe un comentario...">
+                <button type="button" onclick="anadeComentario()">Añadir comentario</button>
+            </div>
+
+            <!-- Lista de comentarios -->
+            <ul id="lista-comentarios"></ul>
+
+            <!-- Campo oculto -->
+            <input type="hidden" id="comentarios" name="comentarios">
+
+            <!-- Mostrar errores -->
+            <ul id="errores" style="color: red;"></ul>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <script src="js/validaciones.js"></script>
+    <script src="js/funciones.js"></script>
+
+    <footer>
+        <p>&copy; 2025 Pastelería Dulce Beatriz | Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>

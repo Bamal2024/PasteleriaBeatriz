@@ -1,0 +1,84 @@
+<!-- sobre-nosotros.html -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - Pastelería Dulce Beatriz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre-nosotros.html" class="active">Sobre Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <h1>Sobre Nosotros</h1>
+    </header>
+    <section class="sobre-nosotros">
+        <div class="sobre-nosotros1">
+            <p>En Pastelería Dulce Beatriz, cada creación es un reflejo de nuestra pasión, dedicación y amor por el arte
+                de
+                la pastelería. <strong class="texto-destacado">Somos una empresa familiar </strong>que se enorgullece de
+                ofrecer productos artesanales
+                <span id="textoExtra" style="display: none;">
+                    de la más alta calidad, elaborados con los mejores ingredientes frescos y naturales. Nos esmeramos
+                    en
+                    cada detalle,
+                    garantizando que cada postre que sale de nuestras manos esté lleno de sabor, frescura
+                    y
+                    esa dedicación que nos caracteriza.
+                    En nuestra pastelería, cada receta es cuidadosamente elaborada, combinando técnicas
+                    tradicionales con un toque único que nos permite brindar a nuestros clientes un producto
+                    excepcional,
+                    lleno
+                    de cariño y creatividad.
+                </span>
+            </p>
+            <button id="btnLeerMas" class="btn-leer-mas" onclick="toggleLeerMas('textoExtra', 'btnLeerMas')">Leer
+                más...</button>
+        </div>
+        <img src="assets/sobre-nosotros.jpg" alt="Nuestra Pastelería">
+        <div class="sobre-nosotros1">
+            <p>Para asegurar la personalización y excelencia de cada pedido, <strong class="texto-destacado">requerimos
+                    al menos una semana hábil de
+                    anticipación.</strong> Este tiempo nos permite trabajar con esmero en cada detalle,
+                <span id="textoExtra2" style="display: none;">
+                    desde la selección de ingredientes hasta la elaboración de decoraciones y sabores personalizados.
+                    <strong class="texto-destacado">Creemos que la pastelería es
+                        un arte, </strong>y como tal, cada encargo es único y especial para nosotros. Nos encanta
+                    trabajar
+                    de
+                    cerca con nuestros clientes para entender sus gustos y necesidades, y crear el postre perfecto para
+                    cada
+                    ocasión, ya sea un
+                    cumpleaños, una boda, una celebración especial o simplemente un capricho delicioso. Cada pedido es
+                    tratado con la misma atención al detalle, porque para nosotros, no hay pequeños encargos, solo
+                    grandes
+                    oportunidades para compartir nuestra pasión por la pastelería.
+                </span>
+            </p>
+            <button id="btnLeerMas2" class="btn-leer-mas" onclick="toggleLeerMas('textoExtra2', 'btnLeerMas2')">Leer
+                más...</button>
+        </div>
+
+        <div class="sobre-nosotros2">
+            <img src="https://img.freepik.com/vector-gratis/logotipo-instagram_1199-122.jpg?semt=ais_hybrid"
+                alt="Logo Instagram">
+            <a href="https://www.instagram.com/pasteleriadulcebeatriz/?hl=es-la">¡Siguenos en Instagram!</a>
+        </div>
+
+    </section>
+    <script src="js/funciones.js"></script>
+    <footer>
+        <p>&copy; 2025 Pastelería Dulce Beatriz | Todos los derechos reservados.</p>
+    </footer>
+</body>
+
+</html>
